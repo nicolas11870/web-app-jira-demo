@@ -1,4 +1,3 @@
-app.get('/home', (req, res) => {
-    res.send('Welcome to the homepage Jira update!');
-});
+// testing jira integration for WEB-124
+console.log("Auth feature scaffold");
 
